@@ -1,0 +1,36 @@
+TrainingCode.py is where we trained the model via Google Collab.
+
+best.pt is the model which we trained and use in our pythonscripts.
+
+testdemo.py is for live testing via webcam, to run the programs simply enter: python3 testdemo.py in your terminal.
+NOTE that we strongly recommend testing the program using Droidcam for Android/IOS to capture the videofeed and use DroidCam client on your computer to broadcast it for the python program. However webcam works as well, but wont come with the best results because of its limitations.
+
+image_stream_demo.py is for displaying the models predictions on new unseen photos, to run it, simply enter python3 image_stream_demo.py in your terminal. 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

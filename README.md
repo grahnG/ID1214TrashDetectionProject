@@ -1,1 +1,0 @@
-"# ID1214TrashDetectionProject" 
